@@ -1,0 +1,28 @@
+.shopshere-spotlight {
+    padding: 2rem;
+    border-radius: 12px;
+    background: #f6f7f9;
+}
+
+.shopshere-spotlight .shopshere-spotlight-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    max-width: 720px;
+}
+
+.shopshere-spotlight .spotlight-eyebrow {
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.shopshere-spotlight .spotlight-heading {
+    margin: 0;
+}
+
+.shopshere-spotlight .spotlight-cta {
+    align-self: flex-start;
+    margin-top: 0.5rem;
+}

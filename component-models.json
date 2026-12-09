@@ -383,6 +383,35 @@
     ]
   },
   {
+    "id": "shopshere-spotlight",
+    "fields": [
+      {
+        "component": "text",
+        "name": "eyebrow",
+        "label": "Badge / Eyebrow",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "heading",
+        "label": "Heading",
+        "valueType": "string"
+      },
+      {
+        "component": "richtext",
+        "name": "description",
+        "label": "Description",
+        "valueType": "string"
+      },
+      {
+        "component": "aem-content",
+        "name": "ctaLink",
+        "label": "CTA Link",
+        "valueType": "string"
+      }
+    ]
+  },
+  {
     "id": "stat-item",
     "fields": [
       {

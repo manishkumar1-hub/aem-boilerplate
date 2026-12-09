@@ -308,6 +308,26 @@
           }
         },
         {
+          "title": "Shopshere Spotlight",
+          "id": "shopshere-spotlight",
+          "plugins": {
+            "xwalk": {
+              "page": {
+                "resourceType": "core/franklin/components/block/v1/block",
+                "template": {
+                  "name": "Shopshere Spotlight",
+                  "filter": "shopshere-spotlight",
+                  "model": "shopshere-spotlight",
+                  "eyebrow": "Featured",
+                  "heading": "Spotlight Title",
+                  "description": "<p>Short promotional copy for Shopshere.</p>",
+                  "ctaLink": "/"
+                }
+              }
+            }
+          }
+        },
+        {
           "title": "Stats",
           "id": "stats",
           "plugins": {
